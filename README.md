@@ -1,5 +1,7 @@
 # Vortex Player
 
+**Español** | [English](README.en.md)
+
 Custom Skill de Amazon Alexa y backend FastAPI para reproducir música de YouTube en dispositivos Echo con pantalla (**Echo Show / Vega OS** mediante APL) y sin pantalla (**Echo Dot / Pop / Studio** mediante `AudioPlayer`).
 
 ![Vortex Player en Echo Show 5](docs/images/echo-show-5-apl.jpg)
@@ -47,6 +49,7 @@ flowchart TD
 VortexPlayerbyAlexa/
 ├── LICENSE
 ├── README.md
+├── README.en.md
 ├── CHANGELOG.md
 ├── CONFIGURACION_ALEXA_DEVELOPER.md
 ├── .gitignore
