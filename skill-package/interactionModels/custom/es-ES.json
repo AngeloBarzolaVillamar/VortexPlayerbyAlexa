@@ -1,0 +1,198 @@
+{
+    "interactionModel": {
+        "languageModel": {
+            "invocationName": "vortex player",
+            "intents": [
+                {
+                    "name": "AMAZON.CancelIntent",
+                    "samples": [
+                        "cancela",
+                        "cancelar"
+                    ]
+                },
+                {
+                    "name": "AMAZON.StopIntent",
+                    "samples": [
+                        "para",
+                        "detén",
+                        "parar",
+                        "detener",
+                        "salir"
+                    ]
+                },
+                {
+                    "name": "AMAZON.HelpIntent",
+                    "samples": [
+                        "ayuda",
+                        "qué puedes hacer",
+                        "cómo funciona"
+                    ]
+                },
+                {
+                    "name": "AMAZON.PauseIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.ResumeIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NextIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.PreviousIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.StartOverIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.RepeatIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.LoopOnIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.LoopOffIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.ShuffleOnIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.ShuffleOffIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.FallbackIntent",
+                    "samples": []
+                },
+                {
+                    "name": "AMAZON.NavigateHomeIntent",
+                    "samples": []
+                },
+                {
+                    "name": "PlayVideoIntent",
+                    "slots": [
+                        {
+                            "name": "query",
+                            "type": "AMAZON.SearchQuery"
+                        }
+                    ],
+                    "samples": [
+                        "reproduce {query}",
+                        "reproducir {query}",
+                        "reprodúceme {query}",
+                        "pon {query}",
+                        "pon a {query}",
+                        "ponme {query}",
+                        "ponme a {query}",
+                        "pon el video de {query}",
+                        "pon el video {query}",
+                        "pon un video de {query}",
+                        "el video de {query}",
+                        "el video {query}",
+                        "video de {query}",
+                        "video {query}",
+                        "un video de {query}",
+                        "busca {query}",
+                        "buscar {query}",
+                        "busca música de {query}",
+                        "quiero escuchar {query}",
+                        "quiero oír {query}",
+                        "quiero poner {query}",
+                        "escuchar {query}",
+                        "toca {query}",
+                        "toca la canción {query}",
+                        "toca la música de {query}",
+                        "coloca {query}",
+                        "coloca la canción {query}",
+                        "pon la música de {query}",
+                        "pon la música {query}",
+                        "música de {query}",
+                        "música {query}",
+                        "la música de {query}",
+                        "pon el tema {query}",
+                        "pon el tema de {query}",
+                        "el tema {query}",
+                        "el tema de {query}",
+                        "tema {query}",
+                        "pon la canción de {query}",
+                        "pon la canción {query}",
+                        "la canción de {query}",
+                        "la canción {query}",
+                        "canción de {query}",
+                        "canción {query}",
+                        "un mix de {query}",
+                        "mix de {query}",
+                        "el mix de {query}",
+                        "el mix {query}"
+                    ]
+                },
+                {
+                    "name": "PlayAudioIntent",
+                    "slots": [
+                        {
+                            "name": "query",
+                            "type": "AMAZON.SearchQuery"
+                        }
+                    ],
+                    "samples": [
+                        "escuchar audio de {query}",
+                        "solo audio de {query}",
+                        "solo audio {query}",
+                        "escuchar solo el audio de {query}",
+                        "pon música de {query}"
+                    ]
+                },
+                {
+                    "name": "VortexNextIntent",
+                    "samples": [
+                        "pasa al siguiente tema",
+                        "pasa al siguiente video",
+                        "cambia al siguiente tema",
+                        "reproduce la siguiente recomendación",
+                        "pasa a la siguiente recomendación"
+                    ]
+                },
+                {
+                    "name": "WhatsUpNextIntent",
+                    "samples": [
+                        "qué sigue",
+                        "qué viene después",
+                        "qué me recomiendas",
+                        "cuáles son las recomendaciones",
+                        "muestra las recomendaciones",
+                        "ver recomendaciones",
+                        "qué hay en la cola",
+                        "siguiente recomendación"
+                    ]
+                },
+                {
+                    "name": "SelectRecommendationIntent",
+                    "slots": [
+                        {
+                            "name": "number",
+                            "type": "AMAZON.NUMBER"
+                        }
+                    ],
+                    "samples": [
+                        "pon la {number}",
+                        "reproduce la {number}",
+                        "la {number}",
+                        "la número {number}",
+                        "pon la número {number}",
+                        "elige la {number}",
+                        "escuchar la {number}"
+                    ]
+                }
+            ],
+            "types": []
+        }
+    }
+}

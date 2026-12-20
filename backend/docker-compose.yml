@@ -1,0 +1,46 @@
+services:
+  alexa-backend:
+    build: .
+    container_name: alexa-youtube-backend
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - MEDIA_CACHE_DIR=${MEDIA_CACHE_DIR:-/var/media/cache}
+      - MEDIA_PUBLIC_URL=${MEDIA_PUBLIC_URL:-http://localhost:8000/media}
+      - COOKIES_FILE=${COOKIES_FILE:-/etc/alexa-media/cookies.txt}
+      - VERIFY_ALEXA_SIGNATURE=${VERIFY_ALEXA_SIGNATURE:-false}
+      - MEDIA_CACHE_MAX_GB=${MEDIA_CACHE_MAX_GB:-3.0}
+      - MEDIA_CACHE_MAX_FILES=${MEDIA_CACHE_MAX_FILES:-50}
+      - MEDIA_CACHE_MAX_AGE_HOURS=${MEDIA_CACHE_MAX_AGE_HOURS:-48}
+      - POT_PROVIDER_URL=${POT_PROVIDER_URL:-http://pot-provider:4416}
+    volumes:
+      - ./app:/app/app
+      - ./cache:/var/media/cache
+      - ./cookies.txt:/etc/alexa-media/cookies.txt
+    ports:
+      - "8010:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  # Generador de PO Tokens para yt-dlp (mitiga "Sign in to confirm you're not a bot"
+  # en IPs de datacenter). Solo accesible dentro de la red de compose: no publicar puertos.
+  pot-provider:
+    image: brainicism/bgutil-ytdlp-pot-provider:latest
+    container_name: alexa-pot-provider
+    restart: always
+    init: true
+
+  # Ejecutar Cloudflare Tunnel directamente como contenedor Docker
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: alexa-cloudflared-tunnel
+    restart: always
+    command: tunnel run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      alexa-backend:
+        condition: service_healthy

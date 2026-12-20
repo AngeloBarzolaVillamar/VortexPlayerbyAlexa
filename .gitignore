@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Entornos y Secretos
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Archivos multimedia temporales y descargas locales
+backend/cache/*
+!backend/cache/.gitkeep
+*.mp4
+*.mp4.part
+*.m4a
+*.part
+*.ytdl
+*.tmp
+*.tmp.mp4
+
+# Cookies de sesion privadas
+backend/cookies.txt
+!backend/cookies.txt.example
+
+# IDE y Sistema Operativo
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

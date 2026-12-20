@@ -1,0 +1,17 @@
+cache/
+*.mp4
+*.m4a
+*.part
+*.ytdl
+*.tmp
+.env
+cookies.txt
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+tests/
+.git
+.gitignore
+.agents/

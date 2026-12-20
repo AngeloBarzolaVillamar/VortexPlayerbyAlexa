@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "es-ES": {
+          "summary": "Reproductor musical minimalista con carátulas, línea de tiempo y recomendaciones YouTube.",
+          "examplePhrases": [
+            "Alexa, abre vortex player",
+            "Alexa, pon a Queen en vortex player",
+            "Alexa, pregunta a vortex player qué sigue"
+          ],
+          "name": "Vortex Player",
+          "description": "Reproduce música de YouTube con interfaz APL minimalista de solo carátula, barra táctil y recomendaciones YouTube Mix para Echo Show 5 (Vega OS) y AudioPlayer para Echo sin pantalla."
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Skill conectada a servidor HTTPS propio.",
+      "category": "STREAMING_SERVICE"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://alexa.tu-dominio.com/api/alexa"
+        },
+        "interfaces": [
+          {
+            "type": "ALEXA_PRESENTATION_APL"
+          },
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}

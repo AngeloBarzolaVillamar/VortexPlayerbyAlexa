@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.31.0
+ask-sdk-core>=1.19.0
+ask-sdk-model>=1.19.0
+ask-sdk-webservice-support>=1.1.0
+yt-dlp[default]>=2025.05.22
+bgutil-ytdlp-pot-provider>=2.0.0
+cryptography>=43.0.0
+requests>=2.32.0
+python-dotenv>=1.0.1

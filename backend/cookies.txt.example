@@ -1,0 +1,4 @@
+# Netscape HTTP Cookie File
+# Exporta las cookies de youtube.com (ej. "Get cookies.txt LOCALLY") en backend/cookies.txt
+# domain  include_subpath path    secure  expires name    value
+.youtube.com    TRUE    /   TRUE    1790000000  LOGIN_INFO  ejemplo_de_cookie
